@@ -1,0 +1,23 @@
+# Java / Maven
+*.class
+out/
+bin/
+target/
+*.iml
+.classpath
+.project
+.settings/
+lib/*.jar
+
+# IDE
+.idea/
+.vscode/
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# Logs
+*.log
+error-log.txt
